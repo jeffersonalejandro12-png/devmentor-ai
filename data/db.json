@@ -1,0 +1,14 @@
+{
+  "users": [],
+  "sessions": {
+    "eb8a237ac4d9929d460100a52f55241dcd13f6e2d60f4b04": {
+      "id": "demo_01d985f3",
+      "email": "demo@devmentor.local",
+      "isDemo": true
+    }
+  },
+  "chats": {
+    "demo_785e10ff": [],
+    "demo_01d985f3": []
+  }
+}
